@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+*.db
+.pytest_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Logs and backups
+*.log
+*.backup
+*.bak
+
+# Local tooling and generated files
+.idea/
+.vscode/
+.coverage
+htmlcov/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python caches and test artifacts
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and IDE settings
+.venv/
+.idea/
+.vscode/
+
+duplicate_backup/

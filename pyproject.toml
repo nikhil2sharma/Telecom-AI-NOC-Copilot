@@ -1,0 +1,25 @@
+[project]
+name = "noc-alarm-service"
+version = "0.1.0"
+description = "FastAPI NOC alarms & KPIs microservice (mock 4G/5G data) with JWT roles, human-in-the-loop approvals and an MCP server for AI agents"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.3.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.3",
+    "pyjwt>=2.15.1",
+    "python-multipart>=0.0.34",
+    "sqlalchemy>=2.1.9",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff.lint]
+ignore = ["N999"]

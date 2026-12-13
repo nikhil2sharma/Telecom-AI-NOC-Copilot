@@ -1,0 +1,4 @@
+﻿This project includes uv.lock for reproducible dependency installation.
+Use `uv sync --locked` to install dependencies without changing the lockfile.
+The Dockerfile uses the committed lockfile during image builds.
+No .env files, local databases, credentials, logs, or private employer/customer data should be included.
