@@ -11,6 +11,7 @@ COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-install-project
 
 COPY app ./app
+COPY agent ./agent
 COPY mcp_server.py ./
 
 RUN useradd -m appuser && chown -R appuser /app

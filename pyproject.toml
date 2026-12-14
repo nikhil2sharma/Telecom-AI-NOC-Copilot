@@ -6,6 +6,7 @@ requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.165.0",
     "httpx>=0.29.0",
+    "langgraph>=0.2",
     "mcp[cli]>=2.3.0",
     "psycopg[binary]>=3.3.9",
     "pydantic-settings>=2.16.3",
