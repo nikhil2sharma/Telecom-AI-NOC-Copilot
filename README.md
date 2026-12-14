@@ -1,4 +1,4 @@
-# Telecom AI NOC Copilot â€” Alarm Management MVP
+# Telecom AI NOC Copilot: Alarm Management MVP
 
 [![CI](https://github.com/nikhil2sharma/Telecom-AI-NOC-Copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/nikhil2sharma/Telecom-AI-NOC-Copilot/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
@@ -40,6 +40,10 @@ flowchart LR
 
 These are roadmap items, not current capabilities: Alembic database migrations, Kafka event streaming, Redis caching/rate limiting, OpenTelemetry/Prometheus, Kubernetes/Helm deployment, vector search/RAG, LangChain, and LangGraph orchestration. The current app uses SQLAlchemy `create_all` for this learning MVP and is not presented as production-ready.
 
+## Reproducible installs
+
+Dependencies are pinned in the committed `uv.lock`. Use `uv sync --locked` so the lockfile is never changed; the Dockerfile uses the same lockfile.
+
 ## Prerequisites
 
 - Python 3.11+
@@ -65,7 +69,7 @@ These are roadmap items, not current capabilities: Alembic database migrations, 
 3. Install dependencies, seed synthetic data, and start the API:
 
    ```bash
-  uv sync --locked
+   uv sync --locked
    uv run python -m app.seed
    uv run uvicorn app.main:app --reload
    ```
